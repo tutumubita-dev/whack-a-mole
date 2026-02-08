@@ -1,9 +1,65 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background: #111;
+  color: #eee;
+}
+
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.card {
+  background: #1b1b1b;
+  border: 1px solid #333;
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.holes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
 
 .hole {
-  background: url("/hole.png") no-repeat center/contain;
+  background: #2a2a2a;
+  border: 1px solid #444;
+  height: 120px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
 }
 
 .mole {
-  background-image: url("/mole.png");
+  font-size: 2rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
 }
 
+.empty {
+  width: 1px;
+  height: 1px;
+}
